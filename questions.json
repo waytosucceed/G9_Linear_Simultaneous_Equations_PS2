@@ -1,0 +1,240 @@
+{
+  "heading": "G9_Solving Cubic Equations using Factor Theorem & Sum/Difference of Two Cubes",
+  "topics": [
+    {
+      "heading": "Solving Cubic Equations using Factor Theorem & Sum/Difference of Two Cubes",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "According to the Factor Theorem, if P(5) = 0 for a cubic polynomial P(x), which of the following must be a linear factor of the polynomial?"
+    ],
+    "options": [
+      "(x + 5)",
+      "(x - 5)",
+      "(5x - 1)",
+      "x³ - 5"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "If (x + 6) is a known factor of the cubic polynomial<br> P(x) = x³ + 6x² - x - 6,<br> what value must P(-6) evaluate to?",
+      "<br>P(-6) = ______"
+    ],
+    "input": [""],
+    "answer": ["0"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The difference of two cubes algebraic identity is<br> a³ - b³ = (a - b)(a² + ab + b²). <br>Use this identity to completely factorise the expression x³ - 64."
+    ],
+    "options": [
+      "(x - 4)(x² + 4x + 16)",
+      "(x - 4)(x² - 4x + 16)",
+      "(x + 4)(x² - 4x + 16)",
+      "(x - 4)(x² + 8x + 16)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Using the sum of two cubes identity<br> a³ + b³ = (a + b)(a² - ab + b²),<br> what is the linear factor for the expression 27x³ + 64?",
+      "<br>The linear factor is (______x + ______)"
+    ],
+    "input": ["", ""],
+    "answer": ["3", "4"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "You are given the cubic equation <br>x³ - 9x² + 26x - 24 = 0.<br> By using trial and error (Hit and Trial), you find that x = 2 is a root because (2)³ - 9(2)² + 26(2) - 24 = 0. Use the Factor Theorem and division to find the remaining two roots."
+    ],
+    "options": [
+      "x = 3, x = 4",
+      "x = -3, x = -4",
+      "x = 2, x = 12",
+      "x = -2, x = 12"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Consider the cubic equation <br>x³ + 5x² + 2x - 8 = 0.<br> Use the \"Hit and Trial\" method by testing factors of the constant term (-8) to find the first root, then factorise completely to find all real roots."
+    ],
+    "options": [
+      "x = 1, x = -2, x = 4",
+      "x = 1, x = -2, x = -4",
+      "x = -1, x = 2, x = 4",
+      "x = -1, x = -2, x = 4"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The polynomial P(x) = 3x³ + kx² - 4x - 16 has a known root of x = 2. By applying the Factor Theorem, find the exact value of the unknown coefficient 'k'.",
+      "<br>The value of k is ______."
+    ],
+    "input": [""],
+    "answer": ["0"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Solve the equation 27x³ + 64 = 0 by factorising using the sum of two cubes identity. Which of the following represents the ONLY real root of this equation?"
+    ],
+    "options": [
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "4",
+            "denominator": "3"
+          }
+        }
+      ],
+      [
+        "x = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "4",
+            "denominator": "3"
+          }
+        }
+      ],
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "3",
+            "denominator": "4"
+          }
+        }
+      ],
+      [
+        "x = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "3",
+            "denominator": "4"
+          }
+        }
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Find the only real root of the modified equation <br>(x - 3)³ - 125 = 0 using difference of two cubes logic or direct rearrangement."
+    ],
+    "options": [
+      "x = 10",
+      "x = 8",
+      "x = 5",
+      "x = -2"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "If (x - 2) and (x + 3) are BOTH guaranteed factors of the cubic polynomial <br>P(x) = x³ + ax² + bx - 12,  <br> find the exact values of 'a' and 'b'.",
+      "<br>a = ______, b = -______"
+    ],
+    "input": ["", ""],
+    "answer": ["3", "4"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The physical volume of an engineered solid block is represented by the polynomial <br>V(x) = 64x³ + 125.<br> The volume can be factorised into a linear dimension (representing height) and a quadratic dimension (representing base area). Using the sum of cubes identity, what is the exact expression for the base area?"
+    ],
+    "options": [
+      "16x² - 20x + 25",
+      "16x² + 20x + 25",
+      "4x² - 20x + 25",
+      "16x² - 40x + 25"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "You are given that x = -3 is a repeated root (meaning it appears exactly twice) of the cubic equation <br>x³ + cx² + dx + 18 = 0.<br> Find the third real root of this equation without needing to find 'c' or 'd' first.",
+      "<br>(Hint: Think about how the constants multiply together when you write out all three factors!)",
+      "<br>The third root is x = -______."
+    ],
+    "input": [""],
+    "answer": ["2"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "You are given the cubic equation <br>x³ + 3x² - 10x - 24 = 0.<br> It is known that x = 3 is one of the roots. By dividing the cubic by its corresponding linear factor, determine the other two roots of the equation."
+    ],
+    "options": [
+      "x = 2, x = 4",
+      "x = -2, x = -4",
+      "x = -3, x = 8",
+      "x = 3, x = -8"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "For the non-monic cubic equation <br>3x³ + 11x² + 5x - 3 = 0,<br> one root is given as x = -3. Determine the other roots of the equation.",
+      "<br>The other two roots are x = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "______",
+          "denominator": "3"
+        }
+      },
+      " and x = -______."
+    ],
+    "input": ["",""],
+    "answer": ["1", "1"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Determine if x = -3 is a root of the equation <br>x³ + 12x² + 47x + 60 = 0.<br> If it is, find the complete set of roots for the equation."
+    ],
+    "options": [
+      "Yes, it is a root. The complete set of roots is -3, -4, and -5.",
+      "Yes, it is a root. The complete set of roots is -3, 4, and 5.",
+      "No, it is not a root.",
+      "Yes, it is a root. The complete set of roots is -3, -10, and -2."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Use substitution or synthetic division to determine if x = 3 is a valid root of the equation <br>x³ - 5x² + 8x + 2 = 0.",
+      "<br>Substituting x = 3 gives a remainder of ______, therefore x = 3 is ___dropdown___ a root of the equation."
+    ],
+    "input": [""],
+    "dropdown": [["definitely", "not"]],
+    "answer": ["8", "not"]
+  }
+
+]
+
+
+    }
+  ]
+}
